@@ -2652,5 +2652,23 @@ video{max-width:100%;max-height:82vh;object-fit:contain}
 @media(max-width:480px){.bio-body .name-inline-gold,.bio-body .name-inline-silver{white-space:normal}}
 @media(max-width:720px){.jt-quote,.jt-quote p,.bio-closing,.aw-body{text-align:left}}
 .nav-links a{min-height:44px;display:inline-flex;align-items:center}
+/* review 2026-12-19: old header on index, events and oman-iisa. Both names in full on two lines on phones and small laptops; 12px minimum in the header. */
+@media (max-width: 600px), (min-width: 901px) and (max-width: 1099px) {
+  .brand-compact { display: flex; flex-direction: column; max-width: none; overflow: visible; text-overflow: clip; white-space: nowrap; font-size: 12px; line-height: 1.25; letter-spacing: .03em }
+  .brand-compact > span:nth-child(2) { display: none }
+}
+@media (min-width: 901px) and (max-width: 1099px) {
+  .nav-links { gap: 12px }
+  .nav-links a { font-size: 12px; letter-spacing: .6px }
+}
+@media (min-width: 1100px) and (max-width: 1500px) {
+  .nav-links a { font-size: 12px; letter-spacing: 1.2px }
+  .brand-full .name-inline-gold, .brand-full .name-inline-silver { font-size: 12px; letter-spacing: .06em }
+}
+@media (min-width: 1100px) and (max-width: 1340px) {
+  .nav-links a { letter-spacing: 1px }
+  .brand-full .name-inline-gold, .brand-full .name-inline-silver { letter-spacing: .03em }
+  .brand-amp { font-size: 12px }
+}
 .footer-meta a{display:inline-block;padding:11px 0}
 .mag-typo-cities,.mag-typo-meta,.yt-badge{font-size:11px}
