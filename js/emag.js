@@ -8,7 +8,8 @@
   var LAST = +root.getAttribute('data-last') || NUMS[NUMS.length - 1], NAME = root.getAttribute('data-name') || 'Magazine';
   var AR = +root.getAttribute('data-ar') || 1219 / 1600, reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   function pad(n) { return ('00' + n).slice(-3); }
-  var P = NUMS.map(function (n) { var f = BASE + 'p' + pad(n); return { n: n, s: f + '-640.jpg', m: f + '.jpg', h: f + '-hd.jpg', t: f + '-th.jpg' }; });
+  var VER = root.getAttribute('data-ver') ? '?v=' + root.getAttribute('data-ver') : ''; // raise data-ver when page images change
+  var P = NUMS.map(function (n) { var f = BASE + 'p' + pad(n); return { n: n, s: f + '-640.jpg' + VER, m: f + '.jpg' + VER, h: f + '-hd.jpg' + VER, t: f + '-th.jpg' + VER }; });
   var IC = {
     prev: '<svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>', next: '<svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>',
     grid: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="9" rx="1"/><rect x="3" y="15" width="7" height="6" rx="1"/><rect x="14" y="15" width="7" height="6" rx="1"/></svg>',
