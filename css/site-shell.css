@@ -97,6 +97,6 @@ button.cx-center{min-height:44px}
 @media(max-width:600px){
   html body .ss-names{display:flex;flex-direction:column;font-size:12px;line-height:1.25;letter-spacing:.03em;white-space:nowrap}
   html body .ss-names .ss-j{display:none}
-  html body .ed-sources a{display:inline-block;min-width:24px;padding:6px 2px;text-align:center}
+  html body .ed-sources a{display:inline-block;min-width:24px;padding:6px 0;text-align:left}
   html body .ed-figure.ed-hero{overflow-x:clip}
 }
